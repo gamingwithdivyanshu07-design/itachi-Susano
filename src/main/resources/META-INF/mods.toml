@@ -1,0 +1,13 @@
+
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="lixzeesusanoo"
+version="1.0.0"
+displayName="Lixzee Itachi Susanoo"
+authors="Divyanshu"
+description='''
+Custom Itachi-inspired Susanoo companion.
+'''
